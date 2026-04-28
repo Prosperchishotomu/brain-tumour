@@ -187,7 +187,7 @@ export default function ScanPage() {
           {/* Actions */}
           <div className="scan-actions">
             <button className="btn btn-primary btn-lg" onClick={handleAnalyze} disabled={!file || loading}>
-              {loading ? <><div className="spinner" /> Analysing Scan...</> : <><Brain size={17} /> Run AI Analysis</>}
+              {loading ? <><div className="spinner" /> Analysing Scan...</> : <><Brain size={17} />Analyse the image</>}
             </button>
             <button className="btn btn-ghost btn-lg" onClick={handleClear} disabled={!file && !result}>
               <RotateCcw size={15} /> Reset
