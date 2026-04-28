@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: brain-tumor-model-server
+  
+server:
+  port: 8080
+  servlet:
+    context-path: /
+    
+model:
+  config:
+    path: brain-tumor-model/configuration.json
+  weights:
+    path: brain-tumor-model/coefficients.bin
+
+logging:
+  level:
+    root: INFO
+    com.braintumor: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"

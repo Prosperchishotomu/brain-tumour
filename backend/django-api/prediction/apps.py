@@ -1,0 +1,11 @@
+"""
+Django app configuration for prediction app.
+"""
+
+from django.apps import AppConfig
+
+
+class PredictionConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'prediction'
+    verbose_name = 'Brain Tumor Prediction'
